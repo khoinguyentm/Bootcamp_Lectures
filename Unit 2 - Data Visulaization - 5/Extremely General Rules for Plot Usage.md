@@ -1,8 +1,8 @@
 # Line Plot:
 Use when:
-You want to visualize trends or changes over time.
-You have continuous data on both axes.
-You want to compare multiple datasets on the same axes.
+- You want to visualize trends or changes over time.
+- You have continuous data on both axes.
+- You want to compare multiple datasets on the same axes.
 
 # Scatter Plot:
 Use when:
